@@ -125,7 +125,7 @@ code. Two design points are worth calling out:
 
 ## Practice Problems
 
-- [0003 - Good Array](../../../problems/codeforces/0000-0099/0003-good-array/README.md) — large input size where I/O overhead alone can be enough to cause a TLE if Fast I/O is not enabled.
+- [0003 - Good Array](../../../problems/codeforces/0000-0019/0003-good-array/README.md) — large input size where I/O overhead alone can be enough to cause a TLE if Fast I/O is not enabled.
 
 ---
 

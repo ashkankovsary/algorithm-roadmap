@@ -207,8 +207,8 @@ Two design choices are worth calling out:
 
 ## Practice Problems
 
-- [0001 - Circle of Apple Trees](../../../problems/codeforces/0000-0099/0001-circle-of-apple-trees/README.md) — uses `sort` as an analysis tool (to count distinct values), not just for ordering output.
-- [0002 - Sort the Array](../../../problems/codeforces/0000-0099/0002-sort-the-array/README.md) — compares a sorted copy of the array against the original to locate a mismatched segment; also highlights a common midpoint-calculation mistake.
+- [0001 - Circle of Apple Trees](../../../problems/codeforces/0000-0019/0001-circle-of-apple-trees/README.md) — uses `sort` as an analysis tool (to count distinct values), not just for ordering output.
+- [0002 - Sort the Array](../../../problems/codeforces/0000-0019/0002-sort-the-array/README.md) — compares a sorted copy of the array against the original to locate a mismatched segment; also highlights a common midpoint-calculation mistake.
 
 ---
 

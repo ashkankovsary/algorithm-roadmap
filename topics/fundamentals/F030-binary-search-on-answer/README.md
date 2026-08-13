@@ -132,8 +132,8 @@ examples, one for each pattern.
 
 ## Practice Problems
 
-- [0006 - Ternary String](../../../problems/codeforces/0000-0099/0006-ternary-string/README.md) — a direct application of the smallest-true pattern.
-- [0007 - Hard Process](../../../problems/codeforces/0000-0099/0007-hard-process/README.md) — a largest-true application that also highlights a common boundary mistake.
+- [0006 - Ternary String](../../../problems/codeforces/0000-0019/0006-ternary-string/README.md) — a direct application of the smallest-true pattern.
+- [0007 - Hard Process](../../../problems/codeforces/0000-0019/0007-hard-process/README.md) — a largest-true application that also highlights a common boundary mistake.
 
 ---
 

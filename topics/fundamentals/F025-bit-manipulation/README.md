@@ -135,7 +135,7 @@ A few design decisions worth calling out:
 
 ## Practice Problems
 
-- [0005 - Petr and a Combination Lock](../../../problems/codeforces/0000-0099/0005-petr-and-a-combination-lock/README.md) — uses a bitmask to enumerate every combination of sign choices.
+- [0005 - Petr and a Combination Lock](../../../problems/codeforces/0000-0019/0005-petr-and-a-combination-lock/README.md) — uses a bitmask to enumerate every combination of sign choices.
 
 ---
 

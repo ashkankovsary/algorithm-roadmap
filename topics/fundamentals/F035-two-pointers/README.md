@@ -139,8 +139,8 @@ See `implementation.cpp` for the full code and two runnable examples.
 
 ## Practice Problems
 
-- [0008 - BerSU Ball](../../../problems/codeforces/0000-0099/0008-bersu-ball/README.md) — opposite-direction pointers matching two separately sorted arrays.
-- [0009 - Books](../../../problems/codeforces/0000-0099/0009-books/README.md) — same-direction pointers as a sliding window bounded by a running sum.
+- [0008 - BerSU Ball](../../../problems/codeforces/0000-0019/0008-bersu-ball/README.md) — opposite-direction pointers matching two separately sorted arrays.
+- [0009 - Books](../../../problems/codeforces/0000-0019/0009-books/README.md) — same-direction pointers as a sliding window bounded by a running sum.
 
 ---
 

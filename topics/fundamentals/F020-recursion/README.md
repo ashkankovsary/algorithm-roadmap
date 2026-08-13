@@ -141,7 +141,7 @@ otherwise turn a linear-time function into a quadratic-time one.
 
 ## Practice Problems
 
-- [0004 - Right-Left Cipher](../../../problems/codeforces/0000-0099/0004-right-left-cipher/README.md)
+- [0004 - Right-Left Cipher](../../../problems/codeforces/0000-0019/0004-right-left-cipher/README.md)
 
 ---
 

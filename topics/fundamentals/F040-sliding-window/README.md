@@ -155,7 +155,7 @@ detail that keeps the algorithm at O(n).
 
 ## Practice Problems
 
-- [0010 - The Best Vacation](../../../problems/codeforces/0000-0099/0010-the-best-vacation/README.md) —
+- [0010 - The Best Vacation](../../../problems/codeforces/0000-0019/0010-the-best-vacation/README.md) —
   applies sliding window over a cyclically repeating array, combined
   with skipping full cycles in O(1) to stay within the time limit.
 
