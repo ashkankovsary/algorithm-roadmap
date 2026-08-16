@@ -17,7 +17,9 @@ This guide helps identify the most suitable algorithm or technique based on comm
 - Prefix Computations
 - Frequency Counting
 - Sliding Window
+  - [F040 - Sliding Window](topics/fundamentals/F040-sliding-window/README.md)
 - Two Pointers
+  - [F035 - Two Pointers](topics/fundamentals/F035-two-pointers/README.md)
 - Coordinate Compression
 
 ---
@@ -28,6 +30,7 @@ This guide helps identify the most suitable algorithm or technique based on comm
 
 - Binary Search
 - Binary Search on Answer
+  - [F030 - Binary Search on Answer](topics/fundamentals/F030-binary-search-on-answer/README.md)
 - Meet in the Middle
 
 ---
