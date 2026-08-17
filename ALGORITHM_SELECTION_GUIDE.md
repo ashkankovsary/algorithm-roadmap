@@ -15,8 +15,11 @@ This guide helps identify the most suitable algorithm or technique based on comm
 
 - Range Sum Queries
   - [DS010 - Prefix Sum](topics/data-structures/DS010-prefix-sum/README.md)
+- Range XOR Queries
+  - [DS015 - Prefix XOR](topics/data-structures/DS015-prefix-xor/README.md)
 - Prefix Computations
-  - [DS010 - Prefix Sum](topics/data-structures/DS010-prefix-sum/README.md)
+  - [DS010 - Prefix Sum](topics/data-structures/DS010-prefix-sum/README.md) — sum
+  - [DS015 - Prefix XOR](topics/data-structures/DS015-prefix-xor/README.md) — xor
 - Frequency Counting
 - Sliding Window
   - [F040 - Sliding Window](topics/fundamentals/F040-sliding-window/README.md)
