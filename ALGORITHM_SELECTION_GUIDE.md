@@ -21,6 +21,8 @@ This guide helps identify the most suitable algorithm or technique based on comm
   - [DS010 - Prefix Sum](topics/data-structures/DS010-prefix-sum/README.md) — sum
   - [DS015 - Prefix XOR](topics/data-structures/DS015-prefix-xor/README.md) — xor
 - Frequency Counting
+- Range Update Queries
+  - [DS020 - Difference Array](topics/data-structures/DS020-difference-array/README.md)
 - Sliding Window
   - [F040 - Sliding Window](topics/fundamentals/F040-sliding-window/README.md)
 - Two Pointers
