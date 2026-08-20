@@ -13,7 +13,7 @@ you want to maximize the total happiness earned over those `x` days.
 
 ## Related Topics
 
-- [F040 - Sliding Window](../../../topics/fundamentals/F040-sliding-window/README.md)
+- [F040 - Sliding Window](../../../../topics/fundamentals/F040-sliding-window/README.md)
 
 ## Solution Idea
 

@@ -11,7 +11,7 @@ the original string.
 
 ## Related Topics
 
-- [F020 - Recursion](../../../topics/fundamentals/F020-recursion/README.md)
+- [F020 - Recursion](../../../../topics/fundamentals/F020-recursion/README.md)
 
 ## Solution Idea
 

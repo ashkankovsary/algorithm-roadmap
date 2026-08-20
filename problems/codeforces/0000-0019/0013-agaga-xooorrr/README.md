@@ -12,7 +12,7 @@ elements equal.
 
 ## Related Topics
 
-- [DS015 - Prefix XOR](../../../topics/data-structures/DS015-prefix-xor/README.md)
+- [DS015 - Prefix XOR](../../../../topics/data-structures/DS015-prefix-xor/README.md)
 
 ## Solution Idea
 

@@ -17,7 +17,7 @@ column.
 
 ## Related Topics
 
-- [DS005 - Arrays](../../../topics/data-structures/DS005-arrays/README.md)
+- [DS005 - Arrays](../../../../topics/data-structures/DS005-arrays/README.md)
 
 ## Solution Idea
 
